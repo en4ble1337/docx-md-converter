@@ -277,9 +277,10 @@ The converter handles the most common formatting. Very niche Word features like 
 ## Project Structure
 
 ```
-docx2md/
+docx-md-converter/
 ├── docx2md.py          # The converter script (this is all you need)
 ├── requirements.txt     # Python dependency list
+├── .gitignore           # Git ignore rules
 ├── LICENSE              # MIT License
 └── README.md            # This file
 ```
