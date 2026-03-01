@@ -53,8 +53,8 @@ Pick ONE of these options:
 
 **Option A: Clone with Git (recommended)**
 ```bash
-git clone https://github.com/YOUR_USERNAME/docx2md.git
-cd docx2md
+git clone https://github.com/en4ble1337/docx-md-converter.git
+cd docx-md-converter
 ```
 
 **Option B: Download manually**
@@ -63,7 +63,7 @@ cd docx2md
 3. Unzip the folder
 4. Open Terminal and navigate into the folder:
 ```bash
-cd ~/Downloads/docx2md-main
+cd ~/Downloads/docx-md-converter-main
 ```
 
 **Step 3: Install the dependency**
@@ -119,8 +119,8 @@ python --version
 
 If you have Git installed:
 ```cmd
-git clone https://github.com/YOUR_USERNAME/docx2md.git
-cd docx2md
+git clone https://github.com/en4ble1337/docx-md-converter.git
+cd docx-md-converter
 ```
 
 **Option B: Download manually**
@@ -129,7 +129,7 @@ cd docx2md
 3. Right click the ZIP file and select **"Extract All"**
 4. Open Command Prompt and navigate to the folder:
 ```cmd
-cd %USERPROFILE%\Downloads\docx2md-main
+cd %USERPROFILE%\Downloads\docx-md-converter-main
 ```
 
 **Step 3: Install the dependency**
